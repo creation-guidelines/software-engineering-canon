@@ -49,7 +49,7 @@ Behaviour matches what the name promises.
 <a id="dry"></a>
 ### DRY
 
-Every piece of knowledge has one authoritative home.
+Every piece of knowledge has one authoritative home. Where another tool, repository or document owns it, ask the owner or refer to it by its identity (an id, a key, a pinned release) - never retype its name, path, version or count. A copy that must exist (a cache, a pin, a rendering) has one named mover.
 
 Also known as
 : Don't repeat yourself
@@ -119,7 +119,7 @@ Sources
 <a id="derive-dont-verify"></a>
 ### Derive, don't verify
 
-Where a fact is needed in several places, declare it once and compute the rest. A test that compares two hand-written copies means a copy should be removed. Keep tests for what cannot be derived (two modules that may not depend on each other, say) and write them against the single declaration.
+Where a fact is needed in several places, declare it once and compute the rest. A test that compares two hand-written copies means a copy should be removed. Keep tests for what cannot be derived (two modules that may not depend on each other, say) and write them against the single declaration. Ask the thing, or the one origin it was made from, and name the stage that knows the fact; a value typed into a check is a second copy of the answer.
 
 Watch out
 : Derivation needs somewhere to derive from: a table, a macro, a type. If building it costs more than the drift it prevents, a test over two copies is the honest fallback. Say so, and keep it small.
@@ -191,6 +191,39 @@ Watch out
 
 Sources
 : [Ansible glossary: idempotency](https://docs.ansible.com/ansible/latest/reference_appendices/glossary.html), [The Art of Unix Programming: Basics of the Unix Philosophy (the Rule of Silence; archived copy)](https://web.archive.org/web/20250102222016/http://www.catb.org/esr/writings/taoup/html/ch01s06.html), [Site Reliability Engineering, chapter 5: Eliminating Toil](https://sre.google/sre-book/eliminating-toil/)
+
+<a id="ask-the-owner-in-a-declared-shape"></a>
+### Ask the owner, in a declared shape
+
+A part that holds a fact answers for it in a shape it declares - a type, a schema, a command with structured output - and another part joins that answer rather than reading the owner's files or its printed text. Where the answer cannot be asked, the missing question is the first piece of work; a parser of the owner's text is a debt, not a join.
+
+Also known as
+: []
+
+Watch out
+: A library function or a command is enough; no service is needed. For glue over a tool that will not change, a small parser may be the honest cost - say so, and keep it small.
+
+<a id="text-is-a-rendering"></a>
+### Text is a rendering
+
+Text for people is made from typed data and is not read back. A program that needs a value asks for the value; a document that states a state is generated from the record of it.
+
+Also known as
+: []
+
+Watch out
+: Free text is right where nothing is to be computed - prose, a rationale, a comment on why. The rule is about states and values.
+
+<a id="every-limit-has-an-owner"></a>
+### Every limit and lifetime has an owner
+
+What is created that is finite or temporary - a resource, a process, a file, a route - names its owner and its end where it is created, and a measure shows how near the limit is.
+
+Also known as
+: []
+
+Watch out
+: A harmless, bounded scratch use needs no ceremony; the rule is for what grows or outlives its maker.
 
 ## Type-driven design
 
