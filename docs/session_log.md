@@ -180,3 +180,15 @@ Considered
 
 Rejected
 : Recording an ocoeco glimpse to get past land (the retired route).
+
+<a id="2026-12-03-ways-from-one-research"></a>
+### Six findings of grenudi/one-research carried into the principles
+
+Date
+: 2026-12-03
+
+Done
+: On the author's approval (Approve all, 2026-12-03): dry and derive-dont-verify amended (ask the owner or refer by identity; ask the thing or its one origin, name the stage); three principles added: ask-the-owner-in-a-declared-shape, text-is-a-rendering, every-limit-has-an-owner. Proposals and their pains: grenudi/one-research WAYS.md.
+
+Considered
+: A new practice row for each (rejected: they are principles, as their sentence is a rule not a procedure).
