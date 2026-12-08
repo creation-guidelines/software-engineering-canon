@@ -34,3 +34,6 @@
 {"concept_id":"converge-and-ask-only-on-change","source_id":"ansible-idempotency"}
 {"concept_id":"converge-and-ask-only-on-change","source_id":"raymond-rule-of-silence"}
 {"concept_id":"converge-and-ask-only-on-change","source_id":"sre-eliminating-toil"}
+{"concept_id":"schema-from-the-types","source_id":"cargo-util-schemas"}
+{"concept_id":"schema-from-the-types","source_id":"schemars"}
+{"concept_id":"schema-from-the-types","source_id":"taplo-schema-directive"}

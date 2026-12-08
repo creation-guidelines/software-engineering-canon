@@ -192,3 +192,18 @@ Done
 
 Considered
 : A new practice row for each (rejected: they are principles, as their sentence is a rule not a procedure).
+
+<a id="2026-12-08-practice-schema-from-the-types-stated"></a>
+### Practice schema-from-the-types stated
+
+Date
+: 2026-12-08
+
+Done
+: Added the practice schema-from-the-types with its three sources (Cargo's cargo-util-schemas, schemars, Taplo's #:schema directive), on the author's go of 2026-12-08 (grenudi/ideal-agent turn 2026-12-08-214820) to decisions 2026-12-08-software-practices-stated-in-the-canon and 2026-12-08-a-data-file-names-its-generated-schema. The canon states the practice once; ideal-agent applies it (a check at land, a moment after a data file is written, the skill write-code-by-the-canon), citing it by id. The sources and their links went in by one tad sql call (TAD_SQL_WRITE_OK=1): ikb source alone is refused here, as a source nobody cites breaks appears_in, and no record adds a source with its citation.
+
+Considered
+: ideal-agent's practices table; ikb; Claude's memory; a copy in each project's CLAUDE.md (research data-schemas in grenudi/ideal-agent).
+
+Rejected
+: Each, for the reasons in decision 2026-12-08-software-practices-stated-in-the-canon: start weight on every role, a copy of the canon's fact, unreviewed per-machine memory, copies that drift.

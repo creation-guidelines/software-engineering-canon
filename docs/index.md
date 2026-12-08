@@ -7,7 +7,7 @@ Guiding idea: make the right thing easy and the wrong thing unrepresentable, and
 
 - [Principles](principles.md): 24
 - [Architectures](architectures.md): 10
-- [Practices](practices.md): 14
-- [Sources](sources.md): 23
+- [Practices](practices.md): 15
+- [Sources](sources.md): 26
 - [Backlog](backlog.md): 9 open of 9
-- [Session Log](session_log.md): 14
+- [Session Log](session_log.md): 15

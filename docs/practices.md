@@ -148,3 +148,11 @@ Sources
 ### Declare the invocation surface
 
 Declare a program's arguments and the environment variables it reads once, as a typed, machine-readable contract (argenv); the parser, the accessors, completions for every shell, the man page and lint all come from that one declaration, so the surface cannot drift from the code and a wrong invocation is reported instead of silently ignored.
+
+<a id="schema-from-the-types"></a>
+### A data file names the schema generated from its types
+
+A program that writes or reads a data file (TOML, JSON, YAML, EDN) derives the file's JSON Schema from the same types that serialize it (schemars in Rust), as draft-07 with unknown keys refused, commits it beside the types at schema/NAME.schema.json, and keeps it equal to them by a test that regenerates it and compares. Each data file names that schema on its first line (TOML #:schema, JSON a $schema key, YAML the yaml-language-server modeline, EDN ;; #:schema), by a URL at the producer's release tag, so an editor and a check judge the file against the version of the program that reads it. The schema lives only in the project that has the types: never hand-written, never copied into its consumers, never in a repository of its own - each of these drifts from the program. Files a tool owns (Cargo.toml, package.json) keep that tool's schema.
+
+Sources
+: [cargo-util-schemas: Cargo's manifest types, the schema generated from them and a test holding it equal](https://github.com/rust-lang/cargo/blob/master/crates/cargo-util-schemas/src/manifest/mod.rs), [Schemars: generate JSON Schema documents from Rust code](https://graham.cool/schemars/), [Taplo: directives (#:schema)](https://taplo.tamasfe.dev/configuration/directives.html)
