@@ -8,6 +8,6 @@ Guiding idea: make the right thing easy and the wrong thing unrepresentable, and
 - [Principles](principles.md): 24
 - [Architectures](architectures.md): 10
 - [Practices](practices.md): 16
-- [Sources](sources.md): 28
-- [Backlog](backlog.md): 9 open of 9
-- [Session Log](session_log.md): 16
+- [Sources](sources.md): 27
+- [Backlog](backlog.md): 8 open of 9
+- [Session Log](session_log.md): 15
