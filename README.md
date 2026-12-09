@@ -15,8 +15,8 @@ The reusable machinery (checking, canonical form, checked edits, rendering) is [
 Commits follow [Conventional Commits](https://www.conventionalcommits.org/) and are linted on every PR; [release-please](https://github.com/googleapis/release-please) turns them into a changelog and tagged releases on `main`.
 
 ## Status
-This repo was the design spike for [text-as-data-template](https://github.com/creation-guidelines/text-as-data-template). No license has been chosen yet.
+This repo was the design spike for [text-as-data-template](https://github.com/creation-guidelines/text-as-data-template).
 
 ## Licence
 
-The knowledge (the data, the pages rendered from it, the prose) is [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0). The scripts, queries, records and schema are MIT OR Apache-2.0 at your choice: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE). `sh bin/check-licences.sh` (run in CI) checks that every tracked file is covered; REUSE.toml says which.
+[0BSD](LICENSE).
