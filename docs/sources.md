@@ -29,4 +29,3 @@
 - [Schemars: generate JSON Schema documents from Rust code](https://graham.cool/schemars/), Graham Esau. Cited by: [A data file names the schema generated from its types](practices.md#schema-from-the-types)
 - [Taplo: directives (#:schema)](https://taplo.tamasfe.dev/configuration/directives.html). Cited by: [A data file names the schema generated from its types](practices.md#schema-from-the-types)
 - [SPDX License List: BSD Zero Clause License (0BSD)](https://spdx.org/licenses/0BSD.html). Cited by: [A project's licence is 0BSD, said once at its root](practices.md#licence-said-once)
-- [REUSE Specification](https://reuse.software/spec-3.3/). Cited by: [A project's licence is 0BSD, said once at its root](practices.md#licence-said-once)

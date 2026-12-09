@@ -6,11 +6,6 @@ Known gaps in this canon, tracked the same way as its content.
 
 ## Open
 
-<a id="choose-a-license"></a>
-### Choose a license
-
-No license chosen yet for this repo or the org overall.
-
 <a id="source-remaining-concepts"></a>
 ### Source the remaining unsourced principles/architectures/practices
 
@@ -50,3 +45,10 @@ The rules were developed in one Rust codebase. Apply them to a project in anothe
 ### Find independent evidence for the project-specific rules
 
 Prose may name and only code may claim, derive do not verify, story grammar and the cold read are supported by one project's experience and its own text. Look for independent sources or run a second experiment.
+
+## Done
+
+<a id="choose-a-license"></a>
+### Choose a license
+
+LICENSE: 0BSD.
