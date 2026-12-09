@@ -207,3 +207,15 @@ Considered
 
 Rejected
 : Each, for the reasons in decision 2026-12-08-software-practices-stated-in-the-canon: start weight on every role, a copy of the canon's fact, unreviewed per-machine memory, copies that drift.
+
+<a id="2026-12-09-practice-licence-said-once-stated-the-canon-is"></a>
+### Practice licence-said-once stated; the canon is 0BSD
+
+Date
+: 2026-12-09
+
+Done
+: Added the practice licence-said-once with its two sources (SPDX's 0BSD page; the REUSE specification, as what is rejected), on the author's ask of 2026-12-09 ('0bsd is to exit from the licensing world and its one and only short notice in a projects root and its enough') and his go that day, to decision 2026-12-09-every-project-0bsd-said-once in grenudi/ideal-agent. The canon applies it to itself: LICENSE is the 0BSD text; LICENSE-MIT, LICENSE-APACHE, LICENSE-CC-BY-SA-4.0, REUSE.toml, bin/check-licences.sh and its CI step are gone; the README says the licence in one line. The rows went in by one tad sql call (TAD_SQL_WRITE_OK=1), as no record adds a practice with its sources.
+
+Rejected
+: Keeping CC-BY-SA for the knowledge and MIT OR Apache-2.0 for the scripts: two licences, a REUSE map and a check to hold them together are the licensing system the author wants gone.

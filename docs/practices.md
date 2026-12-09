@@ -156,3 +156,11 @@ A program that writes or reads a data file (TOML, JSON, YAML, EDN) derives the f
 
 Sources
 : [cargo-util-schemas: Cargo's manifest types, the schema generated from them and a test holding it equal](https://github.com/rust-lang/cargo/blob/master/crates/cargo-util-schemas/src/manifest/mod.rs), [Schemars: generate JSON Schema documents from Rust code](https://graham.cool/schemars/), [Taplo: directives (#:schema)](https://taplo.tamasfe.dev/configuration/directives.html)
+
+<a id="licence-said-once"></a>
+### A project's licence is 0BSD, said once at its root
+
+Every project of ours is 0BSD, and says so once: the 0BSD text in a LICENSE file at the repository's root, and the licence field of a package manifest where a registry needs one (Cargo.toml license = "0BSD", package.json "license": "0BSD", a PKGBUILD's license=('0BSD')). Nothing else carries a licence: no SPDX-License-Identifier or SPDX-FileCopyrightText line in a file, no licence header, no REUSE.toml, .reuse/ or LICENSES/, no pair of LICENSE-MIT and LICENSE-APACHE, no licence-checking script or CI step, and a README says it in one line. 0BSD asks nothing of whoever takes the work - no notice to keep, no attribution - so there is nothing for a file to carry and nothing for a tool to check; it is the way out of the licensing world, not a position in it. Others' code keeps its own terms where it lives (a fork, a vendored file, a patch headed to an upstream such as Linux's GPL-2.0-only), and is left as it came.
+
+Sources
+: [SPDX License List: BSD Zero Clause License (0BSD)](https://spdx.org/licenses/0BSD.html), [REUSE Specification](https://reuse.software/spec-3.3/)
