@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.0](https://github.com/creation-guidelines/software-engineering-canon/compare/v1.3.0...v1.4.0) (2026-12-11)
+
+
+### Features
+
+* licences: CC-BY-SA-4.0 for the knowledge, MIT OR Apache-2.0 for the code ([#39](https://github.com/creation-guidelines/software-engineering-canon/issues/39)) ([0c007e4](https://github.com/creation-guidelines/software-engineering-canon/commit/0c007e46d31579f299e333ee1dbae927c0084691))
+* practice licence-said-once - every project is 0BSD, said once at its root ([#57](https://github.com/creation-guidelines/software-engineering-canon/issues/57)) ([7a68190](https://github.com/creation-guidelines/software-engineering-canon/commit/7a68190d3fa236b10cb31269da621bd2554db0c8))
+* practice schema-from-the-types - a data file names the schema generated from its types ([#56](https://github.com/creation-guidelines/software-engineering-canon/issues/56)) ([d60a75d](https://github.com/creation-guidelines/software-engineering-canon/commit/d60a75d1bc643526545a76f0df95a8688a773b65))
+* six findings of one-research in the principles ([#49](https://github.com/creation-guidelines/software-engineering-canon/issues/49)) ([7bdcb7f](https://github.com/creation-guidelines/software-engineering-canon/commit/7bdcb7f6cf3a8a0ed08791fe3cc2edaaef6dea71))
+* SQL is back: make sql, tad engine in setup, the recipe ([#26](https://github.com/creation-guidelines/software-engineering-canon/issues/26)) ([b5520b2](https://github.com/creation-guidelines/software-engineering-canon/commit/b5520b2313df970a83e7ceb1bcfd7dd2f6aa3c41))
+* the canon follows ideal-knowledge-base 0.20.0 ([#37](https://github.com/creation-guidelines/software-engineering-canon/issues/37)) ([3c7c4bd](https://github.com/creation-guidelines/software-engineering-canon/commit/3c7c4bdfb173ea0df80c86dff1ec890c37c05f52))
+
 ## [1.3.0](https://github.com/creation-guidelines/software-engineering-canon/compare/v1.2.1...v1.3.0) (2026-10-28)
 
 
