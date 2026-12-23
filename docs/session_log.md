@@ -207,3 +207,18 @@ Considered
 
 Rejected
 : Each, for the reasons in decision 2026-12-08-software-practices-stated-in-the-canon: start weight on every role, a copy of the canon's fact, unreviewed per-machine memory, copies that drift.
+
+<a id="2026-12-23-a-tool-needs-no-bundle-added"></a>
+### A principle: a tool needs no bundle
+
+Date
+: 2026-12-23
+
+Done
+: Added the principle a-tool-needs-no-bundle, from the author's words on tools and bundles (linux-phone-oco/docs, turn 2026-12-22-235739) and a test of the rule on all our tools (docs, research/tools-and-bundles-picture/2026-12-23/). No principle here said it: the nearest are separation-of-concerns, top-layers-decide-which-not-how and ask-the-owner-in-a-declared-shape, which speak of modules and answers, not of what is shipped with what. Added the record concept-source, because a source and its citation pass the checks only together.
+
+Considered
+: Extending separation-of-concerns: its statement is one general line, and the bundle would be lost in it.
+
+Rejected
+: Two tools never share code: every tool of ours stands on the argenv library and ikb on tad's; what is wrong is taking another tool's insides, not standing on what it offers. A home in linux-phone-oco/docs or ideal-agent: the rule binds all our code, and those two only apply it or point at it.

@@ -15,7 +15,7 @@ Watch out
 : The root of most of the other principles in this canon.
 
 Served by
-: [Top layers decide which, when and where, never how](principles.md#top-layers-decide-which-not-how) (Which, when and where above. How below.)
+: [Top layers decide which, when and where, never how](principles.md#top-layers-decide-which-not-how) (Which, when and where above. How below.), [A tool needs no bundle](principles.md#a-tool-needs-no-bundle) (The same rule between programs and packages, not only between modules.)
 
 <a id="solid"></a>
 ### SOLID
@@ -62,6 +62,9 @@ Origin
 
 Served by
 : [Derive, don't verify](principles.md#derive-dont-verify) (DRY gives knowledge one home. This says what to do when a second copy is needed: compute it.), [The why needs a carrier that cannot drift](principles.md#the-why-needs-a-carrier-that-cannot-drift) (A reason is knowledge too: give it a home that is checked or generated.)
+
+Pairs with
+: [A tool needs no bundle](principles.md#a-tool-needs-no-bundle) (A format read by two programs has one home: a small crate or schema both stand on.)
 
 <a id="kiss"></a>
 ### KISS
@@ -158,6 +161,9 @@ Watch out
 Serves
 : [Separation of concerns, high cohesion, low coupling](principles.md#separation-of-concerns) (Which, when and where above. How below.), [Stratified design: every layer a small language](architectures.md#stratified-design)
 
+Pairs with
+: [A tool needs no bundle](principles.md#a-tool-needs-no-bundle) (A tool states its job without knowing the bundle above it.)
+
 Sources
 : [Every module is a small language (the rule, its procedure and its worked example)](https://github.com/grenudi/snapall/blob/main/docs/canon/small-languages.md)
 
@@ -203,6 +209,9 @@ Also known as
 Watch out
 : A library function or a command is enough; no service is needed. For glue over a tool that will not change, a small parser may be the honest cost - say so, and keep it small.
 
+Pairs with
+: [A tool needs no bundle](principles.md#a-tool-needs-no-bundle) (What two tools share is the declared shape.)
+
 <a id="text-is-a-rendering"></a>
 ### Text is a rendering
 
@@ -224,6 +233,26 @@ Also known as
 
 Watch out
 : A harmless, bounded scratch use needs no ceremony; the rule is for what grows or outlives its maker.
+
+<a id="a-tool-needs-no-bundle"></a>
+### A tool needs no bundle
+
+A tool does one job and can be built, run, tested and released without whatever ships it. A bundle puts tools into someone's hands together and adds no job of its own: it may depend on tools, never a tool on a bundle. A tool may stand on a library or a tool beneath it, through what that one offers and releases: an interface, a command, a declared format. Two tools side by side share a format, not each other's insides. The test: take the bundle away, and every tool in it still builds, runs and passes its tests.
+
+Also known as
+: Take the bundle away
+
+Watch out
+: A repository, a shared version and a front door are not needs: they are where tools are kept, released and found. A tool that starts another by its command needs it, so it says so plainly when the other is missing. One small job inside a larger program is not yet a tool; it becomes one when somebody outside needs it alone.
+
+Serves
+: [Separation of concerns, high cohesion, low coupling](principles.md#separation-of-concerns) (The same rule between programs and packages, not only between modules.)
+
+Pairs with
+: [Top layers decide which, when and where, never how](principles.md#top-layers-decide-which-not-how) (A tool states its job without knowing the bundle above it.), [Ask the owner, in a declared shape](principles.md#ask-the-owner-in-a-declared-shape) (What two tools share is the declared shape.), [DRY](principles.md#dry) (A format read by two programs has one home: a small crate or schema both stand on.)
+
+Sources
+: [Design Principles and Design Patterns](https://staff.cs.utu.fi/~jounsmed/doos_06/material/DesignPrinciplesAndPatterns.pdf), [Metapackages (Ubuntu project documentation)](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/metapackages/)
 
 ## Type-driven design
 

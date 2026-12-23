@@ -46,6 +46,11 @@ The rules were developed in one Rust codebase. Apply them to a project in anothe
 
 Prose may name and only code may claim, derive do not verify, story grammar and the cold read are supported by one project's experience and its own text. Look for independent sources or run a second experiment.
 
+<a id="render-is-gone-from-tad"></a>
+### make verify says the pages are fresh, but tad 0.19.1 has no render
+
+Seen 2026-12-23: the Makefile's verify runs 'tad canon && tad render' and ignores its failure; tad 0.19.1 answers that render is not a command, and verify still ends with 'docs fresh'. So docs/*.md are no longer renewed or checked by CI. Next: render by the tool that took it over (ikb compose, or another), or retire the pages and the README's link to them.
+
 ## Done
 
 <a id="choose-a-license"></a>
