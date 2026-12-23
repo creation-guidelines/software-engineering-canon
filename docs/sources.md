@@ -29,3 +29,5 @@
 - [Schemars: generate JSON Schema documents from Rust code](https://graham.cool/schemars/), Graham Esau. Cited by: [A data file names the schema generated from its types](practices.md#schema-from-the-types)
 - [Taplo: directives (#:schema)](https://taplo.tamasfe.dev/configuration/directives.html). Cited by: [A data file names the schema generated from its types](practices.md#schema-from-the-types)
 - [SPDX License List: BSD Zero Clause License (0BSD)](https://spdx.org/licenses/0BSD.html). Cited by: [A project's licence is 0BSD, said once at its root](practices.md#licence-said-once)
+- [Design Principles and Design Patterns](https://staff.cs.utu.fi/~jounsmed/doos_06/material/DesignPrinciplesAndPatterns.pdf), Robert C. Martin. Cited by: [A tool needs no bundle](principles.md#a-tool-needs-no-bundle)
+- [Metapackages (Ubuntu project documentation)](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/metapackages/). Cited by: [A tool needs no bundle](principles.md#a-tool-needs-no-bundle)

@@ -35,3 +35,7 @@
 {"from_id":"every-layer-is-a-top","to_id":"screaming-architecture","relation":"pairs-with","note":"Module and directory names that read as the program's purposes."}
 {"from_id":"capture-refactor-compare","to_id":"test-at-the-seams","relation":"pairs-with","note":"The same idea from the outside: the program's whole observable surface is the seam."}
 {"from_id":"capture-refactor-compare","to_id":"ratchet","relation":"pairs-with","note":"A ratchet keeps a rule from getting worse. This keeps a change from altering behaviour."}
+{"from_id":"a-tool-needs-no-bundle","to_id":"separation-of-concerns","relation":"serves","note":"The same rule between programs and packages, not only between modules."}
+{"from_id":"a-tool-needs-no-bundle","to_id":"top-layers-decide-which-not-how","relation":"pairs-with","note":"A tool states its job without knowing the bundle above it."}
+{"from_id":"a-tool-needs-no-bundle","to_id":"ask-the-owner-in-a-declared-shape","relation":"pairs-with","note":"What two tools share is the declared shape."}
+{"from_id":"a-tool-needs-no-bundle","to_id":"dry","relation":"pairs-with","note":"A format read by two programs has one home: a small crate or schema both stand on."}
