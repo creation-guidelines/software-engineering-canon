@@ -13,7 +13,7 @@ make verify   # exactly what CI runs
 |---|---|---|
 | `tables.toml` | every table declared as data - fields, types, allowed values, patterns - the rules across tables, and how the pages read | you, by hand (see below) |
 | `data/<table>.json` | one JSON object per line (JSONL despite the extension) | `tad` only |
-| `docs/*.md` | rendered pages, published to GitHub Pages | `make render` only |
+| `docs/*.md` | rendered pages, published to GitHub Pages | none now: tad has had no render since 2026-12-11, so these pages stand as they were until they become composed pages (`ikb compose`, see the backlog) |
 
 ## Rules
 1. **Never hand-edit `data/*.json` or `docs/*.md`.** Change a row with `tad set`: it checks the whole repository and keeps nothing that breaks a rule. Then `make render`.
@@ -33,7 +33,7 @@ Add or change content:
 ```
 tad set principles --key id --set "name=Name" --set category=core --set "statement=One-line statement."
 tad set principles --key dry --set "caveat=..."
-make render && make verify
+make verify
 ```
 Find concepts still missing a source (backlog):
 ```
