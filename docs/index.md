@@ -1,4 +1,4 @@
-<!-- Generated from data/ by tad. Do not edit by hand. -->
+<!-- Written by `ikb compose` from the rows: change those, not this page. -->
 
 # Software engineering canon
 
@@ -9,5 +9,5 @@ Guiding idea: make the right thing easy and the wrong thing unrepresentable, and
 - [Architectures](architectures.md): 10
 - [Practices](practices.md): 16
 - [Sources](sources.md): 29
-- [Backlog](backlog.md): 9 open of 10
-- [Session Log](session_log.md): 16
+- [Backlog](backlog.md): 9 open of 11
+- [Session Log](session_log.md): 17

@@ -1,0 +1,9 @@
+{"page":"docs/index.md","query":"page-front","about":"grow-the-canon","brief":"What the canon is, and each page with how much it holds","param":null}
+{"page":"docs/principles.md","query":"page-concepts","about":"grow-the-canon","brief":"Every principle, with an anchor by its id","param":"principles"}
+{"page":"docs/architectures.md","query":"page-concepts","about":"grow-the-canon","brief":"Every architecture, with an anchor by its id","param":"architectures"}
+{"page":"docs/practices.md","query":"page-concepts","about":"grow-the-canon","brief":"Every practice, with an anchor by its id","param":"practices"}
+{"page":"docs/sources.md","query":"page-sources","about":"source-remaining-concepts","brief":"Every source, with who cites it","param":null}
+{"page":"docs/backlog.md","query":"page-gaps","about":"grow-the-canon","brief":"The known gaps, open ones first","param":null}
+{"page":"docs/session_log.md","query":"page-session-log","about":"grow-the-canon","brief":"What was done and decided, the oldest first","param":null}
+{"page":"docs/kinds.md","query":"page-kinds","about":"grow-the-canon","brief":"The kinds of things there are","param":null}
+{"page":"docs/thing_questions.md","query":"page-thing-questions","about":"grow-the-canon","brief":"The questions every thing answers","param":null}

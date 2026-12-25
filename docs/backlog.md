@@ -1,4 +1,4 @@
-<!-- Generated from data/ by tad. Do not edit by hand. -->
+<!-- Written by `ikb compose` from the rows: change those, not this page. -->
 
 # Backlog
 
@@ -46,10 +46,10 @@ The rules were developed in one Rust codebase. Apply them to a project in anothe
 
 Prose may name and only code may claim, derive do not verify, story grammar and the cold read are supported by one project's experience and its own text. Look for independent sources or run a second experiment.
 
-<a id="render-is-gone-from-tad"></a>
-### make verify says the pages are fresh, but tad 0.19.1 has no render
+<a id="asked-of-ties"></a>
+### What asking the principles of real ties showed about the principles
 
-Seen 2026-12-23: the Makefile's verify runs 'tad canon && tad render' and ignores its failure; tad 0.19.1 answers that render is not a command, and verify still ends with 'docs fresh'. So docs/*.md are no longer renewed or checked by CI. Next: render by the tool that took it over (ikb compose, or another), or retire the pages and the README's link to them.
+From grenudi/one-overview, research principles-as-code: its web asks a-tool-needs-no-bundle, every-layer-is-a-top and dry of the ties between our things. Three things showed. 1: that nothing may need itself in a circle is only implied, by every-layer-is-a-top; it is the best known rule of this kind and has no entry one can name. 2: that a tool is built with another or runs it by its command, not both, stands in no entry; the judgement there leans on dry. 3: whether a principle can be asked of ties, of code, or only of a person would be a useful field. A proposal, not a verdict: whoever keeps the canon decides.
 
 ## Done
 
@@ -57,3 +57,8 @@ Seen 2026-12-23: the Makefile's verify runs 'tad canon && tad render' and ignore
 ### Choose a license
 
 LICENSE: 0BSD.
+
+<a id="render-is-gone-from-tad"></a>
+### make verify says the pages are fresh, but tad 0.19.1 has no render
+
+The pages are composed since 2026-12-24: a query for each (queries/page-*.sql), written by ikb compose at their old addresses, and verify fails when one is not what the data says.
