@@ -1,4 +1,4 @@
-<!-- Generated from data/ by tad. Do not edit by hand. -->
+<!-- Written by `ikb compose` from the rows: change those, not this page. -->
 
 # Thing Questions
 
@@ -17,7 +17,6 @@ Means
 Answered by
 : words
 
-
 <a id="q-may"></a>
 ### q-may
 
@@ -32,7 +31,6 @@ Means
 
 Answered by
 : row
-
 
 <a id="q-proof"></a>
 ### q-proof
@@ -49,7 +47,6 @@ Means
 Answered by
 : row
 
-
 <a id="q-touch"></a>
 ### q-touch
 
@@ -64,7 +61,6 @@ Means
 
 Answered by
 : row
-
 
 <a id="q-until"></a>
 ### q-until
@@ -81,7 +77,6 @@ Means
 Answered by
 : words
 
-
 <a id="q-what"></a>
 ### q-what
 
@@ -96,7 +91,6 @@ Means
 
 Answered by
 : words
-
 
 <a id="q-whence"></a>
 ### q-whence
@@ -113,7 +107,6 @@ Means
 Answered by
 : row
 
-
 <a id="q-where"></a>
 ### q-where
 
@@ -128,7 +121,6 @@ Means
 
 Answered by
 : row
-
 
 <a id="q-which"></a>
 ### q-which
@@ -145,7 +137,6 @@ Means
 Answered by
 : words
 
-
 <a id="q-whose"></a>
 ### q-whose
 
@@ -160,7 +151,6 @@ Means
 
 Answered by
 : row
-
 
 <a id="q-why"></a>
 ### q-why

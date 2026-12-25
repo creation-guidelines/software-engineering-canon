@@ -1,4 +1,4 @@
-<!-- Generated from data/ by tad. Do not edit by hand. -->
+<!-- Written by `ikb compose` from the rows: change those, not this page. -->
 
 # Session Log
 
@@ -222,3 +222,18 @@ Considered
 
 Rejected
 : Two tools never share code: every tool of ours stands on the argenv library and ikb on tad's; what is wrong is taking another tool's insides, not standing on what it offers. A home in linux-phone-oco/docs or ideal-agent: the rule binds all our code, and those two only apply it or point at it.
+
+<a id="2026-12-24-pages-from-the-data"></a>
+### The pages are made from the data again, at their old addresses
+
+Date
+: 2026-12-24
+
+Done
+: The site's pages come from the data through ikb compose, a query for each: principles, architectures, practices, sources, backlog, session_log, kinds, thing_questions and the front page. Compared with the frozen pages they are the same bytes but for the notice line, the blank lines between two entries of kinds and thing_questions, and one backlog item recorded since. verify compares them, land writes them again after main moved. [site] and [pages] left tables.toml, since nothing reads them any more. ideal-knowledge-base allows a page straight under docs/ for this.
+
+Considered
+: docs/composed/, where other bases keep such pages: every link to a principle, on GitHub and on the site, would break. Links into the canon found in our repositories: 19 links to 17 anchors on three pages, all from snapall's documentation, and one-overview's page of findings links to two of the pages.
+
+Rejected
+: A generator of our own: SQL and ikb compose do it. Keeping ten more pages that tad's renderer had made of every table (composed_pages, decisions, hardware, research, summaries, thing_answers, things, turns, upstream_items, upstreams): looked at each on the live site, nine had no entry and one a single two-word one; no page of the site led to them, and no link to them was found in any clone of ours. The Top agreed on 2026-12-25 that they go.
